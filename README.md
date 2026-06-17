@@ -1,4 +1,4 @@
-# Project2 - Part2: Thread Synchronization with Monitors & Condition Variables
+# Restaurant Ordering System - Part2: Thread Synchronization with Monitors & Condition Variables
 
 **Author:** Aayushka Budhathoki  
 
